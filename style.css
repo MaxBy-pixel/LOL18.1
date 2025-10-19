@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: "Roboto Condensed", sans-serif;
+  color: #212121;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background-color: #ffffff;
+}
+
+.header-main,
+.header-left {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.webstudio {
+  font-family: "Raleway", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #000;
+}
+
+.black {
+  color: #212121;
+  text-decoration: none;
+}
+
+.black:hover {
+  color: #2196f3;
+}
+
+.holy {
+  background-color: #2f303a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 600px;
+}
+
+.holy-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-holy {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  max-width: 700px;
+}
+
+.help {
+  background: linear-gradient(blue, cyan, purple );
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 30px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.help:hover {
+  background: linear-gradient(blue, cyan, purple );
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.feature h3 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: #555;
+}
+
+.center {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 60px 0 30px;
+}
+
+.img {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 80px;
+}
+
+.img img {
+  border-radius: 25px;
+}
+
+.team {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+
+.card p {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.footer {
+  background-color: #2f303a;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
